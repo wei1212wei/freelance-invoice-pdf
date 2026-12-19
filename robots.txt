@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wei1212wei.github.io/freelance-invoice-pdf/sitemap.xml
